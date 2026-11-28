@@ -1,0 +1,23 @@
+disabled = false
+languageCode = "en"
+languageName = "English"
+weight = 1
+title = "Gilman // NetSec Portfolio"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  description = "Network engineering labs, infrastructure automation, and cybersecurity write-ups."
+
+[params.author]
+  name = "Gilman Nahdi Al-fathir"
+  # Opsional: jika ingin pakai foto/avatar, simpan gambar di assets/img/avatar.png lalu hapus tanda # di bawah:
+  # image = "img/avatar.png"
+  headline = "Network Engineering & Cybersecurity"
+  bio = "Building segmented network labs and documenting CTF Challenges."
+  links = [
+    { github = "https://github.com/gilmanalfathir" },
+    { linkedin = "https://linkedin.com/in/gilmanalfathir" }
+  ]
